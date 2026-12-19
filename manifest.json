@@ -1,0 +1,25 @@
+{
+  "background_color": "#f8fafc",
+  "description": "Peça uma corrida em Maragogipe pelo WhatsApp, com botões grandes e uma pergunta por tela.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "192x192",
+      "src": "icon-192.png",
+      "type": "image/png"
+    },
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "pt-BR",
+  "name": "Ponto Digital - Maragogipe",
+  "scope": ".",
+  "short_name": "Ponto Digital",
+  "start_url": ".",
+  "theme_color": "#0f172a"
+}
